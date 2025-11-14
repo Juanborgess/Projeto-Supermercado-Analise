@@ -1,0 +1,26 @@
+ID_Produto,Nome_Produto,Categoria,Preco_Venda_Unitario,Custo_Unitario
+101,Maçã Gala (kg),Hortifruti,6.83,4.5
+102,Banana Prata (kg),Hortifruti,6.08,3.9
+103,Alface Crespa (un),hortifruti,"R$ 3,99",2.8
+104,Pão Francês (un),Padaria,1.06,0.75
+105,Bolo de Chocolate (fatia), Padaria ,9.49,6.5
+106,Leite Integral (L),Laticínios,5.48,4.2
+107,Queijo Mussarela (kg),Laticínios,51.94,35.0
+108,Iogurte Natural (copo),Laticínios,,
+109,Contra-Filé (kg),Açougue,74.94,45.0
+110,Peito de Frango (kg),Açougue,26.45,18.0
+111,Linguiça Toscana (kg),Açougue,"28,50",22.0
+112,Sabão em Pó (caixa),Limpeza,23.47,15.0
+113,Detergente (500ml),Limpeza,3.81,2.3
+114,Água Sanitária (L),Limpeza,6.54,5.0
+115,Shampoo (300ml),Higiene,19.11,12.0
+116,Sabonete (un),Higiene,2.97,1.8
+117,Creme Dental (90g),Higiene,5.43,3.5
+118,Refrigerante (2L),Bebidas,12.93,8.0
+119,Cerveja (Lata 350ml),Bebidas,5.77,3.8
+120,Suco de Laranja (L),Bebidas,10.65,7.5
+121,Arroz (5kg),Mercearia,35.0,28.0
+122,Feijão Carioca (1kg),Mercearia,6.5,7.0
+123,Óleo de Soja (900ml),Mercearia,10.97,6.5
+124,Café (500g),Mercearia,20.37,14.0
+125,Açúcar (1kg),Mercearia,6.73,5.0
